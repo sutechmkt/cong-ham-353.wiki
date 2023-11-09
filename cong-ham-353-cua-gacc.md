@@ -12,7 +12,7 @@ Các doanh nghiệp đã đăng ký thuộc 4 loại sản phẩm bao gồm th�
 [2. Đối với Doanh Nghiệp Tự Đăng Ký](https://github.com/sutechmkt/cong-ham-353/wiki/Cong-ham-353-2021#2-%C4%91%E1%BB%91i-v%E1%BB%9Bi-doanh-nghi%E1%BB%87p-t%E1%BB%B1-%C4%91%C4%83ng-k%C3%BD)
 Các doanh nghiệp sản xuất thực phẩm ngoài 18 nhóm sản phẩm được nêu trên, sau ngày 01/11/2021 có thể tự đăng ký thông qua Hệ thống ứng dụng quản lý đăng ký doanh nghiệp sản xuất thực phẩm nhập khẩu nước ngoài, sử dụng Cổng Thương mại Quốc tế Một cửa. Các hồ sơ cần đối với việc đăng ký tự đăng ký bao gồm đơn đăng ký kinh doanh, hồ sơ chứng minh tư cách của doanh nghiệp, và bản cam kết tuyên bố của doanh nghiệp đáp ứng các yêu cầu quy định.
 
-Đừng bỏ lỡ: [Mã GACC](https://onmogul.com/sutechmkt)
+Đừng bỏ lỡ: [Mã GACC](https://www.weddingbee.com/members/mkt-sutech/)
 
 [3. Thời Gian Hiệu Lực Đăng Ký](https://github.com/sutechmkt/cong-ham-353/wiki/Cong-ham-353-2021#3-th%E1%BB%9Di-gian-hi%E1%BB%87u-l%E1%BB%B1c-%C4%91%C4%83ng-k%C3%BD)
 Các doanh nghiệp đã đăng ký sẽ được Tổng cục Hải quan xác định thời gian hiệu lực và hết hạn của đăng ký. Từ 6 đến 3 tháng trước khi thời hiệu đăng ký hết hiệu lực, các doanh nghiệp sẽ phải thực hiện việc đăng ký gia hạn theo quy định có liên quan tại Điều 20 của Lệnh số 248, nếu không thực hiện gia hạn đăng ký theo quy định sẽ bị huỷ đăng ký.
@@ -22,4 +22,4 @@ Cơ quan thẩm quyền hoặc doanh nghiệp sản xuất thực phẩm nhập 
 
 Cơ quan thẩm quyền của Việt Nam nên quản lý hiệu quả đối với các doanh nghiệp đã đăng ký tại Trung Quốc và đôn đốc các doanh nghiệp đăng ký tại Trung Quốc đảm bảo việc đáp ứng điều kiện đăng ký trong suốt thời gian có hiệu lực của đăng ký.
 
-Công hàm 353/2021 của Cục An toàn thực phẩm xuất nhập khẩu đang giúp rõ ràng hơn việc đăng ký doanh nghiệp sản xuất thực phẩm xuất khẩu vào Trung Quốc. Để biết thêm chi tiết và hướng dẫn cụ thể, các doanh nghiệp nên liên hệ với các cơ quan thẩm quyền hoặc tổ chức có thẩm quyền tại Việt Nam.
+Công hàm 353/2021 của Cục An toàn thực phẩm xuất nhập khẩu đang giúp rõ ràng hơn việc đăng ký doanh nghiệp sản xuất thực phẩm xuất khẩu vào Trung Quốc. Để biết thêm chi tiết và hướng dẫn [đăng ký xuất khẩu sang trung quốc](https://glose.com/activity/654b0c6dba7a2e8ac7b6a8ce) cụ thể, các doanh nghiệp nên liên hệ với các cơ quan thẩm quyền hoặc tổ chức có thẩm quyền tại Việt Nam.
